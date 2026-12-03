@@ -194,7 +194,9 @@ The hardest parts for me were the off-by-one mistakes in the address ranges, and
 Project1 Topology
 ![Topology](screenshots/project1-topology.png)
 Show vlan Brief on SW1, SW2 and SW3
-![show vlan brief on SW1, SW2 and SW3](screenshots/project1-show-vlan-brief1.png,screenshots/project1-show-vlan-brief2.png,screenshots/project1-show-vlan-brief3.png)
+![show vlan brief on SW1, SW2 and SW3](screenshots/project1-show-vlan-brief1.png)
+![show vlan brief on SW1, SW2 and SW3](screenshots/project2-show-vlan-brief1.png)
+![show vlan brief on SW1, SW2 and SW3](screenshots/project3-show-vlan-brief1.png)
 show interface trunk on SW1
 ![show interfaces trunk on SW1](screenshots/project1-show-interfaces-trunk.png)
 Router Subinterfaces
