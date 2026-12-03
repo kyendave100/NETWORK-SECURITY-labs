@@ -192,7 +192,8 @@ The hardest parts for me were the off-by-one mistakes in the address ranges, and
 ## Screenshots
 
 ![Topology](screenshots/project1-topology.png)
-![show vlan brief on SW1, SW2 and SW3](screenshots/project1-show-vlan-brief.png)
+
+![show vlan brief on SW1, SW2 and SW3](screenshots/project1-show-vlan-brief1.pngscreenshots/project1-show-vlan-brief2.pngscreenshots/project1-show-vlan-brief3.png )
 ![show interfaces trunk on SW1](screenshots/project1-show-interfaces-trunk.png)
 ![Router subinterfaces](screenshots/project1-router-subinterfaces.png)
 ![DHCP pools on the server](screenshots/project1-dhcp-pools.png)
